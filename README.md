@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi everyone, I'm Liberty-Villarreal45 🍕
 
-<!--
-**Liberty-Villarreal45/Liberty-Villarreal45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer · Exploring compilers and runtimes
 
-Here are some ideas to get you started:
+**Quick intro:** Data engineer · Python, Go & Rust.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Right now:** Around Las Vegas; Learning OCaml and Elixir; Exploring automation.
+
+**Toolbox:** SQL, TypeScript & Next.js, Ruby, C++ & Python, HTML & CSS
+
+Feel free to reach out if something here resonates.
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
